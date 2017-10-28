@@ -187,7 +187,7 @@ Use this property to change rss feed for news. You can set a different rss for e
 
 Here is an example:
 
-``````
+```
 {
     "default": [ {
         url: "https://articlefeeds.nasdaq.com/nasdaq/symbols?symbol={SYMBOL}",
@@ -197,22 +197,22 @@ Here is an example:
         name: "Yahoo Finance"
       } ]
 }
-`````
+```
 
 Another example:
 
-``````
+```
 {
     "default": {
         url: "https://articlefeeds.nasdaq.com/nasdaq/symbols?symbol={SYMBOL}",
         name: "NASDAQ"
     }
 }
-`````
+```
 
 One more example:
 
-``````
+```
 {
     "default": {
         url: "https://articlefeeds.nasdaq.com/nasdaq/symbols?symbol={SYMBOL}",
@@ -223,7 +223,7 @@ One more example:
         name: "Yahoo Finance"
     }
 }
-`````
+```
 
 #### :chart: trading_controller 
 Trading Controller is a thing which will make your trading live. [[Read more|Trading-Controller]].
