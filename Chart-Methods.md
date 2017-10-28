@@ -43,7 +43,7 @@ Here is a list of supported chart's methods.
 
 # Subscribing To Chart Events
 
-### # onDataLoaded()
+#### onDataLoaded()
 
 You can subscribe using [[Subscription]] object returned by this function to be notified when new history bars are loaded and unsubscribe from the event.
 
